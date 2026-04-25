@@ -1,266 +1,362 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Carter Bartz | Software Developer</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-</head>
-<body>
-
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
     <nav id="navbar">
-        <div class="nav-container">
-            <a href="#hero" class="nav-logo">CB</a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
+      <div class="nav-container">
+        <a href="#hero" class="nav-logo">CB</a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </nav>
 
     <section id="hero">
-        <canvas id="heroCanvas"></canvas>
-        <div class="hero-content">
-            <p class="hero-greeting">Hi, I'm</p>
-            <h1 class="hero-name">Carter Bartz</h1>
-            <div class="hero-role">
-                <span class="role-prefix">I build </span>
-                <span class="role-typed" id="typedText"></span><span class="cursor">|</span>
-            </div>
-            <p class="hero-subtitle">Software Developer &nbsp;·&nbsp; CS Graduate &nbsp;·&nbsp; Bozeman, MT</p>
-            <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary">View My Work</a>
-                <a href="assets/CarterBartz_Resume.pdf" download class="btn btn-secondary">Download Resume</a>
-                <a href="https://github.com/bartzcarter" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
-            </div>
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero-content">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-name">Carter Bartz</h1>
+        <div class="hero-role">
+          <span class="role-typed" id="typedText"></span
+          ><span class="cursor">|</span>
         </div>
-        <div class="hero-scroll">
-            <span>scroll</span>
-            <div class="scroll-line"></div>
+        <p class="hero-subtitle">
+          Software Developer &nbsp;·&nbsp; CS Graduate &nbsp;·&nbsp; Bozeman, MT
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a
+            href="assets/CarterBartz_Resume.pdf"
+            download
+            class="btn btn-secondary"
+            >Download Resume</a
+          >
+          <a
+            href="https://github.com/bartzcarter"
+            target="_blank"
+            rel="noopener"
+            class="btn btn-ghost"
+            >GitHub</a
+          >
         </div>
+      </div>
+      <div class="hero-scroll">
+        <span>scroll</span>
+        <div class="scroll-line"></div>
+      </div>
     </section>
 
     <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-grid">
-                <div class="about-text reveal">
-                    <p>I'm a Computer Science graduate from Montana State University with hands-on experience building web applications, working with databases, and supporting production software systems.</p>
-                    <p>My internships gave me real-world exposure to the full development lifecycle — from writing production-ready frontend features to optimizing SQL queries that directly impacted system performance.</p>
-                    <p>I'm looking for a software development role where I can keep growing, contribute to a great team, and build things that matter.</p>
-                </div>
-                <div class="about-stats reveal">
-                    <div class="stat-card">
-                        <span class="stat-value">3.95</span>
-                        <span class="stat-label">GPA</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-value">2+</span>
-                        <span class="stat-label">Years Experience</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-value">2</span>
-                        <span class="stat-label">Internships</span>
-                    </div>
-                    <div class="stat-card">
-                        <span class="stat-value">MSU</span>
-                        <span class="stat-label">B.S. Computer Science</span>
-                    </div>
-                </div>
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a Computer Science graduate from Montana State University with
+              hands-on experience building web applications, working with
+              databases, and supporting production software systems.
+            </p>
+            <p>
+              My internships gave me real-world exposure to the full development
+              lifecycle — from building production-ready frontend features to
+              optimizing SQL queries that directly impacted system performance.
+            </p>
+            <p>
+              I'm looking for a software development role where I can keep
+              growing, contribute to a great team, and build things that matter.
+            </p>
+          </div>
+          <div class="about-stats reveal">
+            <div class="stat-card">
+              <span class="stat-value">3.95</span>
+              <span class="stat-label">GPA</span>
             </div>
+            <div class="stat-card">
+              <span class="stat-value">2+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">2</span>
+              <span class="stat-label">Internships</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">MSU</span>
+              <span class="stat-label">B.S. Computer Science</span>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <section id="skills" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-group reveal">
-                    <h3>Languages</h3>
-                    <div class="skill-badges">
-                        <span class="badge">Java</span>
-                        <span class="badge">C</span>
-                        <span class="badge">Python</span>
-                        <span class="badge">SQL</span>
-                        <span class="badge">HTML</span>
-                        <span class="badge">CSS</span>
-                        <span class="badge">TypeScript</span>
-                        <span class="badge">JavaScript</span>
-                    </div>
-                </div>
-                <div class="skill-group reveal">
-                    <h3>Web Development</h3>
-                    <div class="skill-badges">
-                        <span class="badge">Flask</span>
-                        <span class="badge">Jinja</span>
-                        <span class="badge">HTMX</span>
-                        <span class="badge">WebDriver IO</span>
-                        <span class="badge">REST APIs</span>
-                    </div>
-                </div>
-                <div class="skill-group reveal">
-                    <h3>Databases</h3>
-                    <div class="skill-badges">
-                        <span class="badge">MySQL</span>
-                        <span class="badge">PostgreSQL</span>
-                        <span class="badge">MS SQL Server</span>
-                        <span class="badge">SSMS</span>
-                    </div>
-                </div>
-                <div class="skill-group reveal">
-                    <h3>Tools</h3>
-                    <div class="skill-badges">
-                        <span class="badge">Git</span>
-                        <span class="badge">GitHub</span>
-                        <span class="badge">Bitbucket</span>
-                        <span class="badge">Jira</span>
-                        <span class="badge">Postman</span>
-                        <span class="badge">SourceTree</span>
-                    </div>
-                </div>
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h3>Languages</h3>
+            <div class="skill-badges">
+              <span class="badge">Java</span>
+              <span class="badge">C</span>
+              <span class="badge">Python</span>
+              <span class="badge">SQL</span>
+              <span class="badge">HTML</span>
+              <span class="badge">CSS</span>
+              <span class="badge">TypeScript</span>
+              <span class="badge">JavaScript</span>
             </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Web Development</h3>
+            <div class="skill-badges">
+              <span class="badge">Flask</span>
+              <span class="badge">Jinja</span>
+              <span class="badge">HTMX</span>
+              <span class="badge">WebDriver IO</span>
+              <span class="badge">REST APIs</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Databases</h3>
+            <div class="skill-badges">
+              <span class="badge">MySQL</span>
+              <span class="badge">PostgreSQL</span>
+              <span class="badge">MS SQL Server</span>
+              <span class="badge">SSMS</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3>Tools</h3>
+            <div class="skill-badges">
+              <span class="badge">Git</span>
+              <span class="badge">GitHub</span>
+              <span class="badge">Bitbucket</span>
+              <span class="badge">Jira</span>
+              <span class="badge">Postman</span>
+              <span class="badge">SourceTree</span>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title">Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item reveal">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card">
-                        <div class="timeline-header">
-                            <h3>Product Development Intern</h3>
-                            <span class="timeline-date">May 2025 – Aug 2025</span>
-                        </div>
-                        <p class="timeline-company">Zoot Enterprises</p>
-                        <ul class="timeline-bullets">
-                            <li>Built a financial fraud detection web application on top of an existing API using a proprietary framework</li>
-                            <li>Utilized SQL querying with MySQL databases throughout the project</li>
-                            <li>Delivered a production-ready product ahead of schedule</li>
-                            <li>Began building an automated testing library using TypeScript and WebDriver IO</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <span class="tag">TypeScript</span>
-                            <span class="tag">MySQL</span>
-                            <span class="tag">WebDriver IO</span>
-                            <span class="tag">REST APIs</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item reveal">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card">
-                        <div class="timeline-header">
-                            <h3>Software Support Intern</h3>
-                            <span class="timeline-date">Spring 2023 – Fall 2024</span>
-                        </div>
-                        <p class="timeline-company">PFL Tech</p>
-                        <ul class="timeline-bullets">
-                            <li>Managed and resolved software issues using Jira Service Desk</li>
-                            <li>Generated reports and debugged database issues using Microsoft SQL Server</li>
-                            <li>Developed internal database functionality to streamline report generation</li>
-                            <li>Optimized SQL queries, improving system performance and efficiency</li>
-                        </ul>
-                        <div class="timeline-tags">
-                            <span class="tag">SQL Server</span>
-                            <span class="tag">SSMS</span>
-                            <span class="tag">Jira</span>
-                        </div>
-                    </div>
-                </div>
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h3>Product Development Intern</h3>
+                <span class="timeline-date">May 2025 – Aug 2025</span>
+              </div>
+              <p class="timeline-company">Zoot Enterprises</p>
+              <ul class="timeline-bullets">
+                <li>
+                  Built a financial fraud detection web application on top of an
+                  existing API using a proprietary framework
+                </li>
+                <li>
+                  Utilized SQL querying with MySQL databases throughout the
+                  project
+                </li>
+                <li>Delivered a production-ready product ahead of schedule</li>
+                <li>
+                  Began building an automated testing library using TypeScript
+                  and WebDriver IO
+                </li>
+              </ul>
+              <div class="timeline-tags">
+                <span class="tag">TypeScript</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">WebDriver IO</span>
+                <span class="tag">REST APIs</span>
+              </div>
             </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <h3>Software Support Intern</h3>
+                <span class="timeline-date">Spring 2023 – Fall 2024</span>
+              </div>
+              <p class="timeline-company">PFL Tech</p>
+              <ul class="timeline-bullets">
+                <li>
+                  Managed and resolved software issues using Jira Service Desk
+                </li>
+                <li>
+                  Generated reports and debugged database issues using Microsoft
+                  SQL Server
+                </li>
+                <li>
+                  Developed internal database functionality to streamline report
+                  generation
+                </li>
+                <li>
+                  Optimized SQL queries, improving system performance and
+                  efficiency
+                </li>
+              </ul>
+              <div class="timeline-tags">
+                <span class="tag">SQL Server</span>
+                <span class="tag">SSMS</span>
+                <span class="tag">Jira</span>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <section id="projects" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <h3>Financial Fraud Detection App</h3>
-                        <span class="project-badge">Internship</span>
-                    </div>
-                    <p>Built a production-ready web application for financial fraud detection at Zoot Enterprises, delivered ahead of schedule. Integrated with an existing API and included an automated testing suite.</p>
-                    <div class="project-tags">
-                        <span class="tag">TypeScript</span>
-                        <span class="tag">MySQL</span>
-                        <span class="tag">WebDriver IO</span>
-                        <span class="tag">REST API</span>
-                    </div>
-                </div>
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <h3>Internal Database Tooling</h3>
-                        <span class="project-badge">Internship</span>
-                    </div>
-                    <p>Developed internal database functionality at PFL Tech that streamlined report generation workflows and optimized SQL queries for improved system performance.</p>
-                    <div class="project-tags">
-                        <span class="tag">SQL Server</span>
-                        <span class="tag">SSMS</span>
-                        <span class="tag">Database Design</span>
-                    </div>
-                </div>
-                <div class="project-card reveal">
-                    <div class="project-header">
-                        <h3>This Portfolio</h3>
-                        <span class="project-badge">Personal</span>
-                    </div>
-                    <p>Designed and built this portfolio site from scratch using vanilla HTML, CSS, and JavaScript — no frameworks. Features scroll animations, a typing effect, and a canvas particle system in the hero.</p>
-                    <div class="project-tags">
-                        <span class="tag">HTML</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">JavaScript</span>
-                        <span class="tag">Canvas API</span>
-                    </div>
-                    <a href="https://github.com/bartzcarter/portfolio" target="_blank" rel="noopener" class="project-link">View Source →</a>
-                </div>
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card reveal">
+            <div class="project-header">
+              <h3>Financial Fraud Detection App</h3>
+              <span class="project-badge">Internship</span>
             </div>
+            <p>
+              Built a production-ready web application for financial fraud
+              detection at Zoot Enterprises, delivered ahead of schedule.
+              Integrated with an existing API and included an automated testing
+              suite.
+            </p>
+            <div class="project-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">WebDriver IO</span>
+              <span class="tag">REST API</span>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <div class="project-header">
+              <h3>Internal Database Tooling</h3>
+              <span class="project-badge">Internship</span>
+            </div>
+            <p>
+              Developed internal database functionality at PFL Tech that
+              streamlined report generation workflows and optimized SQL queries
+              for improved system performance.
+            </p>
+            <div class="project-tags">
+              <span class="tag">SQL Server</span>
+              <span class="tag">SSMS</span>
+              <span class="tag">Database Design</span>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <div class="project-header">
+              <h3>This Portfolio</h3>
+              <span class="project-badge">Personal</span>
+            </div>
+            <p>
+              Designed and built this portfolio site from scratch using vanilla
+              HTML, CSS, and JavaScript — no frameworks. Features scroll
+              animations, a typing effect, and a canvas particle system in the
+              hero.
+            </p>
+            <div class="project-tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Canvas API</span>
+            </div>
+            <a
+              href="https://github.com/bartzcarter/portfolio"
+              target="_blank"
+              rel="noopener"
+              class="project-link"
+              >View Source →</a
+            >
+          </div>
         </div>
+      </div>
     </section>
 
     <section id="contact" class="section">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="contact-subtitle">I'm currently looking for software development opportunities. If you have a role that might be a good fit, I'd love to hear from you.</p>
-            <div class="contact-links">
-                <a href="mailto:bartzcarter@gmail.com" class="contact-card">
-                    <span class="contact-icon">✉</span>
-                    <span>bartzcarter@gmail.com</span>
-                </a>
-                <a href="https://github.com/bartzcarter" target="_blank" rel="noopener" class="contact-card">
-                    <span class="contact-icon">&lt;/&gt;</span>
-                    <span>github.com/bartzcarter</span>
-                </a>
-                <a href="https://www.linkedin.com/in/carter-bartz-72300b291/" target="_blank" rel="noopener" class="contact-card">
-                    <span class="contact-icon">in</span>
-                    <span>linkedin.com/in/carter-bartz-72300b291</span>
-                </a>
-            </div>
-            <a href="assets/CarterBartz_Resume.pdf" download class="btn btn-primary" style="margin-top: 2.5rem; display: inline-block;">Download Resume</a>
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="contact-subtitle">
+          I'm currently looking for software development opportunities. If you
+          have a role that might be a good fit, I'd love to hear from you.
+        </p>
+        <div class="contact-links">
+          <a href="mailto:bartzcarter@gmail.com" class="contact-card">
+            <span class="contact-icon">✉</span>
+            <span>bartzcarter@gmail.com</span>
+          </a>
+          <a
+            href="https://github.com/bartzcarter"
+            target="_blank"
+            rel="noopener"
+            class="contact-card"
+          >
+            <span class="contact-icon">&lt;/&gt;</span>
+            <span>github.com/bartzcarter</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/carter-bartz-72300b291/"
+            target="_blank"
+            rel="noopener"
+            class="contact-card"
+          >
+            <span class="contact-icon">in</span>
+            <span>linkedin.com/in/carter-bartz-72300b291</span>
+          </a>
         </div>
+        <a
+          href="assets/CarterBartz_Resume.pdf"
+          download
+          class="btn btn-primary"
+          style="margin-top: 2.5rem; display: inline-block"
+          >Download Resume</a
+        >
+      </div>
     </section>
 
     <footer>
-        <div class="container">
-            <p>
-                Built with vanilla HTML, CSS &amp; JS &nbsp;·&nbsp;
-                <a href="https://github.com/bartzcarter/portfolio" target="_blank" rel="noopener">Source on GitHub</a>
-                &nbsp;·&nbsp;
-                Built with <a href="https://claude.ai/code" target="_blank" rel="noopener">Claude Code</a>
-            </p>
-        </div>
+      <div class="container">
+        <p>
+          Built with vanilla HTML, CSS &amp; JS &nbsp;·&nbsp;
+          <a
+            href="https://github.com/bartzcarter/portfolio"
+            target="_blank"
+            rel="noopener"
+            >Source on GitHub</a
+          >
+          &nbsp;·&nbsp; Built with
+          <a href="https://claude.ai/code" target="_blank" rel="noopener"
+            >Claude Code</a
+          >
+        </p>
+      </div>
     </footer>
 
     <script src="js/main.js"></script>
-</body>
+  </body>
 </html>

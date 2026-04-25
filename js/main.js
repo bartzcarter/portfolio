@@ -46,11 +46,10 @@ navLinks.forEach(link => {
 // each one. Classic "typewriter" effect using setTimeout.
 // ============================================================
 const roles = [
-    'software.',
-    'web apps.',
-    'clean code.',
-    'fast queries.',
-    'things that matter.',
+    'I build software.',
+    'I learn fast.',
+    'I care about the details.',
+    'I collaborate well.',
 ];
 
 const typedEl = document.getElementById('typedText');
